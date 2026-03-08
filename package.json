@@ -1,0 +1,16 @@
+{
+  "name": "@ark-node/module-vpn",
+  "version": "1.0.0",
+  "description": "WireGuard VPN one-click module for Ark Node",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/"
+  },
+  "keywords": ["ark-node", "module", "vpn"],
+  "author": "ArkNodeOS",
+  "license": "MIT",
+  "peerDependencies": {
+    "@ark-node/core": "^1.0.0"
+  }
+}
